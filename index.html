@@ -384,9 +384,9 @@ const S={
 //  MAP
 // ═══════════════════════════════════════════
 const map=L.map('map',{center:[40.4,-3.7],zoom:5});
-const tDk=L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+const tDk=L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png?key=cb1_5jed_1_e3307f33b5c7fab70053ac1b',
   {attribution:'© OSM © CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
-const tLt=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+const tLt=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5jed_1_e3307f33b5c7fab70053ac1b',
   {attribution:'© OSM © CARTO',subdomains:'abcd',maxZoom:19});
 
 // ═══════════════════════════════════════════
@@ -788,8 +788,8 @@ var mlMap=null, mlReady=false, mlTerrain=false, pgisOpen=false;
 function mlStyle(){
   var dk=document.documentElement.getAttribute('data-theme')!=='light';
   var t=dk
-    ?['https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png','https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png']
-    :['https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png','https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png'];
+    ?['https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png?key=cb1_5jed_1_e3307f33b5c7fab70053ac1b','https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png?key=cb1_5jed_1_e3307f33b5c7fab70053ac1b']
+    :['https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=cb1_5jed_1_e3307f33b5c7fab70053ac1b','https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=cb1_5jed_1_e3307f33b5c7fab70053ac1b'];
   return{version:8,glyphs:'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
     sources:{
       osm:{type:'raster',tiles:t,tileSize:256,maxzoom:19,attribution:'(c) OSM (c) CARTO'},
